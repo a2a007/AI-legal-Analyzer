@@ -1,0 +1,17 @@
+# Ignore python virtual environments
+.venv/
+env/
+venv/
+.venv
+# Ignore environment variable files
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Logs
+*.log

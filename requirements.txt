@@ -1,0 +1,6 @@
+unstructured-client
+google-generativeai
+python-dotenv
+pydantic
+FlagEmbedding
+torch

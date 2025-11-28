@@ -1,0 +1,66 @@
+1. Purpose
+
+This policy outlines basic low-risk guidelines to ensure smooth cooperation between two companies during service delivery.
+The purpose is to maintain operational stability, legal compliance, and mutual transparency with minimal restrictions.
+
+2. Risk Identification (Low-Risk Items Only)
+Risk Type	Description	Risk Level	Mitigation
+Communication Delay	Minor delays in sharing project updates	Low	Weekly check-ins
+Minor Technical Issue	Small bugs or temporary website slowdown	Low	Quick patch release
+Misunderstanding of Requirements	Clarification needed on tasks	Low	Written confirmation
+3. Risk Severity Scale (Low-Only)
+Level	Meaning
+Low	Minor issue, does not affect business operations, easily fixable
+Very Low	No business impact, negligible risk
+
+There are no medium or high risks in this policy.
+
+4. Legal Compliance Checklist (Simple Version)
+
+✔ Both companies maintain confidentiality
+✔ Basic data privacy standards followed
+✔ No sensitive or regulated data shared
+✔ Only necessary work-related information exchanged
+✔ Standard contract laws observed
+✔ Both parties adhere to mutually agreed timelines
+
+5. Operational Guidelines (Low-Risk)
+
+All tasks must be documented clearly.
+
+Project details must be acknowledged via email or messaging tools.
+
+Any delay must be communicated within 24 hours.
+
+Service provider will fix minor bugs within 2–3 business days.
+
+Both parties will maintain regular communication and transparency.
+
+6. Mandatory Clauses (All Low-Risk)
+✔ Confidentiality
+
+No confidential or proprietary information will be shared outside the agreement.
+
+✔ Payment Clarity
+
+Invoices will be paid within the agreed timeframe.
+
+✔ Limited Liability
+
+The service provider is liable only for direct issues caused by negligence.
+
+✔ Termination
+
+Either party may terminate the contract with simple written notice 15–30 days prior.
+
+7. Mitigation Guidelines
+
+Use clear, documented communication.
+
+Deliver small weekly updates to avoid misunderstandings.
+
+Keep security patches and system updates current.
+
+Avoid sharing unnecessary sensitive information.
+
+Immediately notify the other party about any concern or delay.
