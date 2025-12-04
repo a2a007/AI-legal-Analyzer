@@ -1,0 +1,263 @@
+.contract-input textarea {
+    min-height: 250px;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.contract-input .or-separator {
+    text-align: center;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #555;
+}
+
+.file-input-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.file-input-container input[type="file"] {
+    display: none; /* Hide the native file input */
+}
+
+.choose-file-button {
+    background-color: #6c757d; /* A neutral color for the button */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-right: 10px; /* Space between button and file name */
+}
+
+.choose-file-button:hover {
+    background-color: #5a6268;
+}
+
+.file-name-display {
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #555;
+    font-style: italic;
+}
+
+.policy-definition h3 {
+    color: #007bff;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.policy-actions {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.policy-actions button {
+    width: auto;
+    padding: 10px 20px;
+}
+
+.policy-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.policy-item div {
+    flex-grow: 1;
+    margin-right: 10px;
+}
+
+.remove-policy-button {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    transition: background-color 0.3s ease;
+}
+
+.remove-policy-button:hover {
+    background-color: #c82333;
+}
+
+.add-policy-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.add-policy-form input,
+.add-policy-form select {
+    flex: 1;
+    min-width: 120px;
+}
+
+.add-policy-form button {
+    width: auto;
+    align-self: flex-end;
+}
+
+.analysis-results .overall-risk-summary {
+    background-color: #e0f7fa;
+    border-left: 5px solid #00bcd4;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.analysis-results .overall-risk-summary .low-risk-indicator {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #c3e6cb;
+}
+
+.analysis-results .overall-risk-summary h3 {
+    color: #00838f;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #b2ebf2;
+    padding-bottom: 5px;
+}
+
+.analysis-results .overall-risk-summary h4 {
+    color: #0056b3;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.analysis-results .overall-risk-summary ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.analysis-results .overall-risk-summary li {
+    background-color: transparent;
+    border: none;
+    padding: 2px 0;
+    margin-bottom: 2px;
+}
+
+.analysis-results .result-item {
+    border: 1px solid #d4edda;
+    background-color: #e6ffe6;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.analysis-results .result-item h3 {
+    color: #28a745;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.analysis-results .result-item p {
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+.analysis-results .result-item strong {
+    color: #0056b3;
+}
+
+/* Chatbot Styles */
+.chatbot-container {
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fcfcfc;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.chatbot-messages {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message-bubble {
+    padding: 10px 15px;
+    border-radius: 18px;
+    max-width: 75%;
+    word-wrap: break-word;
+}
+
+.message-bubble.user {
+    background-color: #007bff;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+.message-bubble.bot {
+    background-color: #e2e6ea;
+    color: #333;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.message-bubble.bot.loading {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.message-bubble.bot.error {
+    background-color: #dc3545;
+    color: white;
+}
+
+.no-messages {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.chatbot-input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    background-color: #fff;
+}
+
+.chatbot-input-area input {
+    flex-grow: 1;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+}
+
+.chatbot-input-area button {
+    padding: 8px 15px;
+    border-radius: 20px;
+}

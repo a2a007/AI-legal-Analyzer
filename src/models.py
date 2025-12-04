@@ -1,4 +1,5 @@
 from pydantic import BaseModel, Field
+from typing import List
 
 class RiskCheck(BaseModel):
     clause_name: str = Field(description="The name of the clause being analyzed.")
@@ -8,3 +9,8 @@ class RiskCheck(BaseModel):
     risk_level: str = Field(description="LOW, MEDIUM, or HIGH.")
     citation: str = Field(description="Section number or location.")
     reasoning: str = Field(description="Explanation of the finding.")
+
+class PolicyRule(BaseModel):
+    clause_name: str
+    policy_rule: str
+    risk_level_if_violated: str

@@ -1,0 +1,169 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative; /* Needed for absolute positioning of overall reset button */
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+/* Overall Reset Button Styling */
+.overall-reset-button {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 8px 12px;
+  font-size: 0.9em;
+  border-radius: 4px;
+}
+
+/* Tab Navigation Styles */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  border-bottom: 1px solid #444;
+}
+
+.tabs button {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 5px 5px 0 0;
+  margin: 0 2px;
+}
+
+.tabs button:hover {
+  background-color: #555;
+}
+
+.tabs button.active {
+  background-color: #007bff;
+  color: white;
+  border-bottom: 3px solid #0056b3;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 20px;
+  flex-grow: 1;
+}
+
+.analysis-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.input-policy-column {
+  flex: 1;
+  min-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.results-column {
+  flex: 2;
+  min-width: 500px;
+}
+
+section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 0; /* Removed bottom margin as sections are now in columns */
+  flex: 1;
+}
+
+section h2 {
+  color: #0056b3;
+  margin-top: 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Secondary button style for Clear/Reset actions */
+button.secondary {
+  background-color: #6c757d;
+}
+
+button.secondary:hover {
+  background-color: #5a6268;
+}
+
+textarea,
+input[type="text"],
+select {
+  width: calc(100% - 22px);
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Chatbot section takes full width */
+.chatbot-section {
+  width: 100%;
+  max-width: 900px; /* Optional: constrain width for better readability */
+  margin: 0 auto; /* Center the chatbot */
+}
